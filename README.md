@@ -1,6 +1,6 @@
 ## 👋 Hey, I'm Nauman Chaudhry
 
-Founder @Brinn and Software Engineer. 4+ years building with MERN, Next.js, React Native and AI-native stacks. Based in Islamabad.
+Software engineer in Islamabad, Pakistan. Founder of [Opstin Technologies](https://www.opstintechnologies.com) (AutoCaption Studio, Brinn, MUNCircuit) and frontend engineer at ImagineArt. 4+ years building with Next.js, React, Node.js, React Native and AI-native stacks.
 
 I take ownership, ship fast, and care about the details.
 
@@ -60,5 +60,5 @@ A private, portable AI memory layer. Capture thoughts via WhatsApp, get them enr
 - 🔭 Currently building **[Brinn](https://brinn.app)** — an AI memory layer for humans
 - 🌱 Deep in knowledge graphs (Neo4j), AI enrichment pipelines, and MCP integrations
 - 💬 Ask me about full-stack development, AI-native product architecture, or building in Pakistan
-- 📫 Reach me at [iamnauman.com](https://iamnauman.com) or [LinkedIn](https://www.linkedin.com/in/naumanch)
+- 📫 Reach me at [naumanchaudhry.me](https://www.naumanchaudhry.me) or [LinkedIn](https://www.linkedin.com/in/naumanch)
 - ⚡ Fun fact: I debug with curiosity first, Stack Overflow second
